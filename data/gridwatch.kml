@@ -69,6 +69,166 @@
     </Style>
 
     <Placemark>
+        <name>Pre-Application Consultation RequestLocated in Meadstown and surrounding townlan</name>
+        <styleUrl>#style_solar</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Pre-Application Consultation RequestLocated in Meadstown and surrounding townlan</b><br>
+                <b>Ref:</b> 324726<br>
+                <b>Type:</b> SOLAR<br>
+                <b>Status:</b> Withdrawn Description: Proposed 110 kV Substation, Grid connection and associated Solar PV Farm<br>
+                <b>Lodged:</b> 14/10/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/324726" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-8.4756,51.8985,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Planning AppealMackney Brackernagh(Clancarty) , Site A involves lands to the nor</name>
+        <styleUrl>#style_solar</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Planning AppealMackney Brackernagh(Clancarty) , Site A involves lands to the nor</b><br>
+                <b>Ref:</b> 501764<br>
+                <b>Type:</b> SOLAR<br>
+                <b>Status:</b> Appeal withdrawn S.140(1)(a) Description: Provision of electric vehicle charging hub for 36 vehicles including solar pan<br>
+                <b>Lodged:</b> 24/07/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/501764" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-9.0568,53.2707,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>REDIII Amendment - Private DevelopmentLocated in County KilkennyCase reference:3</name>
+        <styleUrl>#style_wind</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>REDIII Amendment - Private DevelopmentLocated in County KilkennyCase reference:3</b><br>
+                <b>Ref:</b> 324363<br>
+                <b>Type:</b> WIND<br>
+                <b>Status:</b> Alter decision - Not a material Alteration (EIAR Case) Description: Section 146B Request to amend permission for the app<br>
+                <b>Lodged:</b> 11/06/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/324363" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-7.2493,52.6538,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Private Development - REDIII Pre-applicationlocated in Gortnahurra, northwest of</name>
+        <styleUrl>#style_wind</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Private Development - REDIII Pre-applicationlocated in Gortnahurra, northwest of</b><br>
+                <b>Ref:</b> 320752<br>
+                <b>Type:</b> WIND<br>
+                <b>Status:</b> Withdrawn Description: Proposed development of 16 wind turbines, a temporary construction compound, a permanent operatio<br>
+                <b>Lodged:</b> 28/08/2024<br>
+                <a href="https://www.pleanala.ie/en-ie/case/320752" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-9.4001,53.8378,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Private Development - REDIII Pre-applicationlocated in the townlands of Ballymac</name>
+        <styleUrl>#style_wind</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Private Development - REDIII Pre-applicationlocated in the townlands of Ballymac</b><br>
+                <b>Ref:</b> 323818<br>
+                <b>Type:</b> WIND<br>
+                <b>Status:</b> Withdrawn Description: Proposed development of Cooneal Wind Farm consisting of 14 no. wind turbines, a permanent 110kV s<br>
+                <b>Lodged:</b> 22/10/2025<br>
+                <a href="https://www.pleanala.ie/en-ie/case/323818" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-9.4001,53.8378,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Private Development - REDIII Pre-applicationin the townlands of Bunaveela, Derry</name>
+        <styleUrl>#style_wind</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Private Development - REDIII Pre-applicationin the townlands of Bunaveela, Derry</b><br>
+                <b>Ref:</b> 324081<br>
+                <b>Type:</b> WIND<br>
+                <b>Status:</b> Withdrawn Description: The proposed development consists of 20 wind turbines and associated infrastructure<br>
+                <b>Lodged:</b> 11/02/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/324081" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-8.2439,53.4129,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Electricity Development Applicationlocated in the townland of Walterstown, Dunbo</name>
+        <styleUrl>#style_grid</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Electricity Development Applicationlocated in the townland of Walterstown, Dunbo</b><br>
+                <b>Ref:</b> 324031<br>
+                <b>Type:</b> GRID<br>
+                <b>Status:</b> Approve with Conditions Description: Construction of 110kV substation and associated infrastructure<br>
+                <b>Lodged:</b> 19/01/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/324031" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-6.6567,53.6046,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
+        <name>Pre-Application Consultation RequestMullanafawnia, Co. OffalyCase reference:3246</name>
+        <styleUrl>#style_grid</styleUrl>
+        <description>
+            <![CDATA[
+            <div style="font-family: Arial; max-width: 300px;">
+                <b>Pre-Application Consultation RequestMullanafawnia, Co. OffalyCase reference:3246</b><br>
+                <b>Ref:</b> 324608<br>
+                <b>Type:</b> GRID<br>
+                <b>Status:</b> Is a Strat. Infrast. Dev. Description: Proposed development of a new 110kV substation and 110kV Underground Cable<br>
+                <b>Lodged:</b> 24/08/2026<br>
+                <a href="https://www.pleanala.ie/en-ie/case/324608" target="_blank">View Details →</a>
+            </div>
+            ]]>
+        </description>
+        <Point>
+            <coordinates>-7.5,53.1,0</coordinates>
+        </Point>
+    </Placemark>
+
+    <Placemark>
         <name>Pre-Application Consultation Requestat Ballysumaghan, Fannybrock, Co. SligoCase </name>
         <styleUrl>#style_grid</styleUrl>
         <description>
@@ -225,306 +385,6 @@
         </description>
         <Point>
             <coordinates>-6.6567,53.6046,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation Requestat a site located in Leopardstown, within th</name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation Requestat a site located in Leopardstown, within th</b><br>
-                <b>Ref:</b> 324769<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 30/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324769" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-6.2603,53.3498,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Planning AppealTownlands of Lissaniska, Oakwood South, Cahernaglass, Ryehill Dem</name>
-        <styleUrl>#style_solar</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Planning AppealTownlands of Lissaniska, Oakwood South, Cahernaglass, Ryehill Dem</b><br>
-                <b>Ref:</b> 502380<br>
-                <b>Type:</b> SOLAR<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 27/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/502380" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-9.0568,53.2707,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Planning AppealSite in the Townlands of Lacka More Parkmore Lissireen Tullacrime</name>
-        <styleUrl>#style_solar</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Planning AppealSite in the Townlands of Lacka More Parkmore Lissireen Tullacrime</b><br>
-                <b>Ref:</b> 502393<br>
-                <b>Type:</b> SOLAR<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 29/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/502393" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-9.5231,52.1546,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Applicationlocated in Ballydermot (and other townla</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Applicationlocated in Ballydermot (and other townla</b><br>
-                <b>Ref:</b> 324763<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 30/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324763" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-6.9028,53.1584,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Applicationlocated at Killoshulan and adjacent town</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Applicationlocated at Killoshulan and adjacent town</b><br>
-                <b>Ref:</b> 324764<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 30/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324764" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-7.2493,52.6538,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII ApplicationWithin the towlands of Cloghmoyne, Carro</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII ApplicationWithin the towlands of Cloghmoyne, Carro</b><br>
-                <b>Ref:</b> 324767<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 29/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324767" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-9.4001,53.8378,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation RequestTawlaght, Lough Allen, Co. RoscommonCase ref</name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation RequestTawlaght, Lough Allen, Co. RoscommonCase ref</b><br>
-                <b>Ref:</b> 324778<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Unknown<br>
-                <b>Lodged:</b> 30/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324778" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-8.1868,53.6291,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation RequestBallygammane, Co. TipperaryCase reference:32</name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation RequestBallygammane, Co. TipperaryCase reference:32</b><br>
-                <b>Ref:</b> 324762<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Invalid Description: Whether the continued carrying out of restoration works at the quarry following the expiry of plann<br>
-                <b>Lodged:</b> 27/10/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324762" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-7.8246,52.6807,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation Requestat Wards Cross, in the townland of Newpark, </name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation Requestat Wards Cross, in the townland of Newpark, </b><br>
-                <b>Ref:</b> 324085<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Is a Strat. Infrast. Dev. Description: Proposed development of a new 440kV/220kV/110kV substation and associated ancilla<br>
-                <b>Lodged:</b> 13/02/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324085" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-8.2439,53.4129,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Pre-applicationFreneystown and adjacent townlands, </name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Pre-applicationFreneystown and adjacent townlands, </b><br>
-                <b>Ref:</b> 317589<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Consultations Closed Description: Proposed renewable energy development of 8 wind turbines and all associated works.<br>
-                <b>Lodged:</b> 14/07/2023<br>
-                <a href="https://www.pleanala.ie/en-ie/case/317589" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-7.2493,52.6538,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Applicationlocated in Ballincurra, Ballingayrour, B</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Applicationlocated in Ballincurra, Ballingayrour, B</b><br>
-                <b>Ref:</b> 323780<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Grant Perm. w   Conditions Description: 10 year planning permission for Ballinlee Wind Farm consisting of 17 no. wind tu<br>
-                <b>Lodged:</b> 29/09/2025<br>
-                <a href="https://www.pleanala.ie/en-ie/case/323780" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-8.6267,52.6638,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation RequestBalgathern, St. Peter's ED, The Borough Dist</name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation RequestBalgathern, St. Peter's ED, The Borough Dist</b><br>
-                <b>Ref:</b> 317091<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Consultations Closed Description: Proposed new 110kV substation to feed into the existing Drybridge-Louth 110kV overhead<br>
-                <b>Lodged:</b> 11/05/2023<br>
-                <a href="https://www.pleanala.ie/en-ie/case/317091" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-6.4827,53.9257,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Pre-applicationlocated within the townlands of Anna</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Pre-applicationlocated within the townlands of Anna</b><br>
-                <b>Ref:</b> 324453<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Withdrawn Description: Proposed Development of 16 no. wind turbines, 110kV substation, 110kV grid connection and associa<br>
-                <b>Lodged:</b> 19/06/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324453" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-8.2439,53.4129,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Pre-Application Consultation RequestRicetown, Co. MeathCase reference:324626Stat</name>
-        <styleUrl>#style_grid</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Pre-Application Consultation RequestRicetown, Co. MeathCase reference:324626Stat</b><br>
-                <b>Ref:</b> 324626<br>
-                <b>Type:</b> GRID<br>
-                <b>Status:</b> Is not Strat. Infrast. Dev. Description: proposed extension and addition of new electrical equipment to a consented 110k<br>
-                <b>Lodged:</b> 03/09/2026<br>
-                <a href="https://www.pleanala.ie/en-ie/case/324626" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-6.6567,53.6046,0</coordinates>
-        </Point>
-    </Placemark>
-
-    <Placemark>
-        <name>Private Development - REDIII Pre-applicationCoole, Co. Westmeath.Case reference:</name>
-        <styleUrl>#style_wind</styleUrl>
-        <description>
-            <![CDATA[
-            <div style="font-family: Arial; max-width: 300px;">
-                <b>Private Development - REDIII Pre-applicationCoole, Co. Westmeath.Case reference:</b><br>
-                <b>Ref:</b> 306188<br>
-                <b>Type:</b> WIND<br>
-                <b>Status:</b> Consultations Closed Description: Windfarm with a capacity greater than 50 MW.<br>
-                <b>Lodged:</b> 16/12/2019<br>
-                <a href="https://www.pleanala.ie/en-ie/case/306188" target="_blank">View Details →</a>
-            </div>
-            ]]>
-        </description>
-        <Point>
-            <coordinates>-7.5,53.5,0</coordinates>
         </Point>
     </Placemark>
 
